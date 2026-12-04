@@ -1,0 +1,61 @@
+html {scroll-padding-top:82px}
+.site-header {position:sticky;top:0;z-index:15;box-shadow:0 1px 0 #1637290a}
+.site-header>.wrap {position:relative}
+.nav-actions,.quick-nav,.menu-title,.browse-heading,.tab-pref {display:flex;align-items:center}
+.nav-actions {gap:22px}
+.site-header nav.quick-nav {gap:21px}
+.site-header .quick-nav a {display:block;padding:6px 0}
+.quick-nav a[aria-current] {box-shadow:inset 0 -2px #447d51;color:#184f35;font-weight:700}
+.site-menu {border:0;position:static}
+.site-menu>summary {display:flex;align-items:center;gap:9px;border-radius:6px;background:#183e31;color:white;padding:8px 13px;font-size:.93rem;min-height:39px;white-space:nowrap}
+.site-menu>summary::after {display:none}
+.menu-symbol {width:15px;height:12px;border-block:1.5px solid currentColor;position:relative}
+.menu-symbol::before {content:"";position:absolute;top:calc(50% - .75px);left:0;right:0;border-top:1.5px solid currentColor}
+.menu-sheet {position:absolute;right:0;top:calc(100% + 4px);width:min(690px,100%);background:white;color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 35px #10291e30;padding:18px 20px;max-height:calc(100dvh - 84px);overflow:auto;overscroll-behavior:contain}
+.menu-title,.browse-heading {justify-content:space-between;gap:12px;flex-wrap:wrap}
+.menu-title {padding-bottom:10px;border-bottom:1px solid var(--line)}
+.menu-title>a {font-weight:700}
+.menu-groups,.directory-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dir-group {min-width:0}.dir-group ul {list-style:none;padding:0;margin:0}
+.menu-groups h3 {font-size:.87rem;color:var(--sub);padding:12px 6px 1px;margin:0}
+.dest {text-decoration:none;display:block;border-radius:4px;color:var(--ink)}
+.dest:hover,.dest:focus-visible {background:#edf4e9;text-decoration:none}
+.menu-groups .dest {padding:6px;font-size:.94rem}
+.browse {padding:28px 0 30px;background:#eef2eb;border-bottom:1px solid #c8d6ca}
+.browse-heading {margin-bottom:17px}
+.browse h1 {font-size:clamp(2rem,3vw,2.8rem);letter-spacing:-.055em;margin:0;line-height:1.25}
+.tab-pref {font-size:.88rem;color:var(--sub);gap:6px;cursor:pointer}
+.tab-pref[hidden]{display:none}
+.tab-pref input {accent-color:var(--forest);width:16px;height:16px}
+.directory-grid {gap:14px}
+.directory-grid .dir-group {border:1px solid var(--line);border-radius:10px;background:white;overflow:hidden}
+.directory-grid h3 {padding:10px 18px;margin:0;background:#d8e8d2;color:#214731;font-size:1.05rem}
+.directory-grid .tone-1 h3 {background:#dce8eb;color:#23464e}.directory-grid .tone-2 h3 {background:#eae3ce;color:#594c2b}
+.directory-grid ul {padding:3px 9px 5px}
+.directory-grid li+li {border-top:1px solid #e4e9e3}
+.directory-grid .dest {padding:8px 9px}
+.directory-grid .dest b {font-size:1.04rem}
+.directory-grid .dest small {display:block;font-size:.88rem;color:var(--sub);line-height:1.5}
+.observation-title {font-size:clamp(3.1rem,5.1vw,5rem);line-height:1.15;letter-spacing:-.05em;margin:16px 0 18px}
+.observation-title span {color:var(--mint)}
+@media(max-width:780px) {
+ .site-header nav.quick-nav {display:none}
+ .directory-grid {grid-template-columns:1fr;gap:8px}
+ .directory-grid .dir-group {display:grid;grid-template-columns:7.5rem 1fr}
+ .directory-grid h3 {padding:12px 10px}
+ .directory-grid ul {padding:5px 8px;display:flex;align-items:center;flex-wrap:wrap;gap:2px}
+ .directory-grid .dest {padding:7px 6px}.directory-grid .dest b {font-size:.92rem}
+ .directory-grid .dest small {display:none}.directory-grid li+li {border:0}
+ html {scroll-padding-top:68px}
+}
+@media(max-width:510px) {
+ .browse {padding:20px 0}.directory-grid .dir-group {display:block}
+ .directory-grid h3 {padding:5px 12px;font-size:.94rem}
+ .directory-grid ul {padding:3px 5px}
+ .directory-grid .dest {padding:8px 6px}
+ .menu-sheet {padding:12px 15px;max-height:calc(100dvh - 67px)}
+ .menu-groups {grid-template-columns:1fr;gap:4px}
+ .menu-groups .dir-group ul {display:flex;gap:0 6px;flex-wrap:wrap}
+ .menu-groups .dir-group h3 {padding:8px 3px 1px}
+ .menu-groups .dest {padding:9px 3px;font-size:.89rem}
+}
